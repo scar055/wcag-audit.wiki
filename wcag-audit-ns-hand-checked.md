@@ -6,7 +6,7 @@ light house hand check list:
 3. visual order of the page does follow dom order
 4. user focus is trapped in one region in the start and arrival text box
 5. users focus is directed to the next thing that is focused on the page
-6. landmark elements are used for navigation
+6. landmark elements are used for navigation but header is used multiple times
 7. of screen content is hidden from focus
 8. custom controls have aria label
 9. custom controls have aria roles
